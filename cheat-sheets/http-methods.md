@@ -67,3 +67,4 @@ Most public APIs use PATCH for updates, with the rule that an omitted field is u
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-http-methods) has lessons on HTTP methods, URL design, and cases where REST does not fit.
 - Next reference: [HTTP status codes](http-status-codes.md).
+- Free article: [How to Design a RESTful API: Resources, Methods, and Status Codes](https://www.designgurus.io/blog/what-is-restful-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-http-methods), which shows the methods applied to a full API.

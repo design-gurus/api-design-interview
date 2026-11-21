@@ -86,3 +86,4 @@ There are two forms. A generic `/operations` collection, shown above, works for 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-long-running-operations) has full lessons on asynchronous APIs and on streaming responses from AI models.
 - See the pattern in [Design a file upload API](../questions/design-a-file-upload-api.md).
 - Next concept: [caching and conditional requests](caching-and-conditional-requests.md).
+- Free answer: [What is polling vs long-polling vs webhooks?](https://www.designgurus.io/answers/detail/what-is-polling-vs-long-polling-vs-webhooks?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-long-running-operations), the ways a client learns that an operation has finished.

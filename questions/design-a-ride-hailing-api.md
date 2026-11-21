@@ -95,3 +95,4 @@ HTTP/1.1 201 Created
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-ride-hailing-api) includes a complete ride sharing API design and a ten-minute version of the answer.
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-ride-hailing-api) covers matching and location storage at scale.
 - Related: [resource modeling](../concepts/resource-modeling.md).
+- Free article: [How to Design a Ride Sharing Service](https://www.designgurus.io/blog/ride-sharing-service?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-ride-hailing-api), the system design behind this API.

@@ -63,3 +63,4 @@ An admin table with 300 rows, a search result where users expect page numbers, o
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-pagination) has full lessons on pagination, filtering, and bulk operations.
 - See a cursor under load in [Design a social feed API](../questions/design-a-social-feed-api.md).
 - Next concept: [idempotency](idempotency.md).
+- Free answer: [Offset vs Cursor Pagination: Trade-offs and When to Use Each](https://www.designgurus.io/answers/detail/pagination-patterns-offset-vs-cursor?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-pagination)

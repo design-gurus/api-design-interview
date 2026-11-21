@@ -74,3 +74,4 @@ A status code is the first thing a client reads, and its first digit tells the c
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-http-status-codes) has a full lesson on status codes and a closing lesson of review cheat sheets.
 - Previous reference: [HTTP methods](http-methods.md).
+- Free article: [How to Design a RESTful API: Resources, Methods, and Status Codes](https://www.designgurus.io/blog/what-is-restful-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-http-status-codes), which shows the status codes applied to a full API.

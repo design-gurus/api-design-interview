@@ -101,6 +101,17 @@ It is a unique value that the client sends with a write request. The server stor
 
 It is the name Meta commonly uses for a design round centered on the API and the data model of a product feature. Design Gurus explains it in [What is a product architecture interview at Meta?](https://www.designgurus.io/answers/detail/what-is-a-product-architecture-interview-at-meta-facebook?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme)
 
+## Free reading on DesignGurus.io
+
+- Free article: [API Design Interview Questions: 10 Worked Answers and a Method](https://www.designgurus.io/blog/api-design-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): practice questions with full answers.
+- Free article: [The API Design Checklist: 10 Decisions to Make Before You Write Code](https://www.designgurus.io/blog/api-design-checklist?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): a review list for any design.
+- Free article: [API Design Best Practices: 10 Rules for Clean, Scalable APIs](https://www.designgurus.io/blog/10-best-api-design-practices?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): the rules behind a clear contract.
+- Free article: [How to Design a RESTful API: Resources, Methods, and Status Codes](https://www.designgurus.io/blog/what-is-restful-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): the REST basics in one place.
+- Free article: [REST vs GraphQL vs gRPC](https://www.designgurus.io/blog/rest-graphql-grpc-system-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): differences, performance, and when to use each.
+- Free article: [Grokking Idempotency in System Design](https://www.designgurus.io/blog/grokking-idempotency?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): how safe retries work.
+- Free article: [Grokking Webhooks](https://www.designgurus.io/blog/grokking-webhooks?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): how a service pushes events to its clients.
+- Free answer: [Stripe API Design Interview: What to Expect and How to Prepare](https://www.designgurus.io/answers/detail/stripe-api-design-interview-expectations?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=readme): one company's version of this round.
+
 ## Go deeper
 
 This repository is an index and a set of short references. The full course teaches each topic with diagrams, complete worked designs, and chapter assessments.

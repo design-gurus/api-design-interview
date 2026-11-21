@@ -88,3 +88,4 @@ The client sends each part with `PUT` to its URL. PUT is idempotent, so a failed
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-file-upload-api) has a lesson on large uploads and downloads and a complete file storage API design.
 - Related: [idempotency](../concepts/idempotency.md) and [HTTP methods](../cheat-sheets/http-methods.md).
+- Free article: [How to Design a Cloud Storage Service](https://www.designgurus.io/blog/design-cloud-storage-service?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-file-upload-api), the storage architecture that receives these uploads.

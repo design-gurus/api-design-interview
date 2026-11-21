@@ -84,3 +84,4 @@ Location: /links/blue-shoes
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-url-shortener-api) uses a URL shortener as its first complete design.
 - The matching system design question, with storage and scale, is in the [grokking-system-design](https://github.com/design-gurus/grokking-system-design) repository.
 - Related: [HTTP status codes](../cheat-sheets/http-status-codes.md).
+- Free article: [How to Design a URL Shortener](https://www.designgurus.io/blog/url-shortening?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-url-shortener-api), the system design behind this API.

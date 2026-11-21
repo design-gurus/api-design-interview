@@ -66,3 +66,4 @@ A key is not the only tool. `PUT /users/u_7/settings` with a full body is idempo
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-idempotency) has a full lesson on idempotency keys and a payment API capstone that depends on them.
 - Apply it in [Design a payments API](../questions/design-a-payments-api.md).
 - Next concept: [versioning](versioning.md).
+- Free article: [Grokking Idempotency in System Design](https://www.designgurus.io/blog/grokking-idempotency?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-idempotency), the same idea on the server side of the contract.

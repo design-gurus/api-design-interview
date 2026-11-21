@@ -84,3 +84,4 @@ A retry with the same `client_message_id` returns the original message with 200 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-chat-api) works a chat API and a messaging app in full, with a lesson on real-time delivery.
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-chat-api) covers the messaging system behind this contract.
 - Related: [pagination](../concepts/pagination.md).
+- Free article: [How to Design a Real-Time Chat Application](https://www.designgurus.io/blog/design-chat-application?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-chat-api), the system design behind this API.

@@ -73,3 +73,5 @@ Step 4 keeps the largest share in every version.
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework) teaches this framework in its first chapter and applies it to a complete design at the end of each chapter.
 - Practice it on [Design a URL shortener API](questions/design-a-url-shortener-api.md), the smallest question in this repository.
 - Check your answer against the [common mistakes](cheat-sheets/common-mistakes.md).
+- Free article: [The API Design Checklist: 10 Decisions to Make Before You Write Code](https://www.designgurus.io/blog/api-design-checklist?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework)
+- Free answer: [What are the stages of API design?](https://www.designgurus.io/answers/detail/what-are-the-stages-of-api-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework)

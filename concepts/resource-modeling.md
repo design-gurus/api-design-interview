@@ -55,3 +55,5 @@ A resource with a `status` field needs a stated set of allowed transitions. For 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling) has a full chapter on resource modeling, URL design, and field types.
 - Next concept: [REST versus gRPC versus GraphQL](rest-vs-grpc-vs-graphql.md).
 - See the model applied in [Design a booking API](../questions/design-a-booking-api.md).
+- Free answer: [What is REST API design?](https://www.designgurus.io/answers/detail/what-is-rest-api-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling)
+- Free article: [API Design Best Practices: 10 Rules for Clean, Scalable APIs](https://www.designgurus.io/blog/10-best-api-design-practices?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling), including the rules for naming resources.
