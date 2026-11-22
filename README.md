@@ -133,6 +133,8 @@ This repository is an index and a set of short references. The full course teach
 
 Related free repositories: [grokking-system-design](https://github.com/design-gurus/grokking-system-design), [microservices-interview-questions](https://github.com/design-gurus/microservices-interview-questions), and [frontend-system-design-interview](https://github.com/design-gurus/frontend-system-design-interview).
 
+For the system design round, see [Grokking System Design](https://github.com/design-gurus/grokking-system-design), the free companion guide with 30 patterns, 59 question walkthroughs, and 35 cheat sheets.
+
 ## Contributing
 
 Corrections and new questions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
