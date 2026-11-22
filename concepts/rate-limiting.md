@@ -81,6 +81,9 @@ Document the expected client behavior as part of the contract.
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rate-limiting) covers rate limiting for classic APIs and for compute-heavy AI APIs.
+- Lesson: [Rate Limiting in the Contract](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/rate-limiting-in-the-contract?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rate-limiting), in Grokking Modern API Design Interview
+- Lesson: [Rate Limiting Expensive Compute](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/rate-limiting-expensive-compute?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rate-limiting), in Grokking Modern API Design Interview
+- Lesson: [Token Bucket vs Leaky Bucket](https://www.designgurus.io/course-play/grokking-the-system-design-interview/doc/token-bucket-vs-leaky-bucket?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rate-limiting), in Grokking the System Design Interview
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rate-limiting) covers how to build a distributed rate limiter.
 - Next concept: [webhooks](webhooks.md).
 - Free article: [How to Design a Rate Limiter: Algorithms, Architecture, and Trade-offs](https://www.designgurus.io/blog/grokking-rate-limiters?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rate-limiting), the server side of the limits in the contract.

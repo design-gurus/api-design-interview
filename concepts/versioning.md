@@ -60,6 +60,8 @@ The additive approach ships the feature without a new version, which is the resu
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-versioning) has a full lesson on versioning and compatibility.
+- Lesson: [Versioning and Backward Compatibility](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/versioning-and-backward-compatibility?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-versioning), in Grokking Modern API Design Interview
+- Lesson: [Field Types That Break Contracts](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/field-types-that-break-contracts?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-versioning), in Grokking Modern API Design Interview
 - Next concept: [error design](error-design.md).
 - Related: [common mistakes](../cheat-sheets/common-mistakes.md).
 - Free answer: [API Versioning Best Practices for Microservices](https://www.designgurus.io/answers/detail/what-are-the-best-practices-for-api-versioning-in-microservices?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-versioning), which compares URI, header, and semantic versioning.

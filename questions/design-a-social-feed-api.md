@@ -83,6 +83,9 @@ Authorization: Bearer tok_abc
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-social-feed-api) has a chapter on designing an API for one screen, with a news feed worked in full.
+- Lesson: [Interview Question: Design the API Behind a News Feed Screen](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/interview-question-design-the-api-behind-a-news-feed-screen?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-social-feed-api), in Grokking Modern API Design Interview
+- Lesson: [Capstone: Design the Twitter API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/capstone-design-the-twitter-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-social-feed-api), in Grokking Modern API Design Interview
+- Lesson: [Designing Facebook's Newsfeed](https://www.designgurus.io/course-play/grokking-the-system-design-interview/doc/designing-facebooks-newsfeed?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-social-feed-api), in Grokking the System Design Interview
 - The client side of the same feed is in the [frontend-system-design-interview](https://github.com/design-gurus/frontend-system-design-interview) repository.
 - Related: [caching and conditional requests](../concepts/caching-and-conditional-requests.md).
 - Free article: [How to Design a Social Media News Feed](https://www.designgurus.io/blog/design-social-media-news-feed?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-social-feed-api), the system design behind this API.

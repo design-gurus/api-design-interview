@@ -56,6 +56,8 @@ Most candidates who fail this round know REST well. They fail because the answer
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-common-mistakes) includes a critique exercise on a flawed API and a lesson on the warning signs interviewers record.
+- Lesson: [Interview Question: Critique This API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/interview-question-critique-this-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-common-mistakes), in Grokking Modern API Design Interview
+- Lesson: [Warning Signs and Decision Cheat Sheets](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/red-flags-and-decision-cheat-sheets?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-common-mistakes), in Grokking Modern API Design Interview
 - Practice against these mistakes with [Design a booking API](../questions/design-a-booking-api.md).
 - Return to the [cheat sheets index](README.md).
 - Free article: [API Design Best Practices: 10 Rules for Clean, Scalable APIs](https://www.designgurus.io/blog/10-best-api-design-practices?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-common-mistakes), the practices that prevent most of these mistakes.

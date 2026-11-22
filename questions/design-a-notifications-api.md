@@ -84,5 +84,7 @@ The status moves through `queued`, `sent`, `delivered`, and `failed`. A user who
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-notifications-api) has a notification API capstone that covers webhooks, asynchronous sends, and batch operations.
+- Lesson: [Capstone: Design a Live Notification API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/capstone-design-a-live-notification-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-notifications-api), in Grokking Modern API Design Interview
+- Lesson: [Real Time Delivery: WebSockets, SSE, and Long Polling](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/real-time-delivery-websockets-sse-and-long-polling?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-notifications-api), in Grokking Modern API Design Interview
 - [Grokking Microservices for System Design Interviews](https://www.designgurus.io/course/grokking-microservices-for-system-design-interviews?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-notifications-api) covers the event-driven services behind this contract.
 - Return to the [questions index](README.md).

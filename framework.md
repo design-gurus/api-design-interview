@@ -71,6 +71,9 @@ Step 4 keeps the largest share in every version.
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework) teaches this framework in its first chapter and applies it to a complete design at the end of each chapter.
+- Lesson: [A Framework for API Design Answers](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/a-framework-for-api-design-answers?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework), in Grokking Modern API Design Interview
+- Lesson: [Requirements Gathering for an API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/requirements-gathering-for-an-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework), in Grokking Modern API Design Interview
+- Lesson: [The 10 Minute API Answer](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/the-10-minute-api-answer?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework), in Grokking Modern API Design Interview
 - Practice it on [Design a URL shortener API](questions/design-a-url-shortener-api.md), the smallest question in this repository.
 - Check your answer against the [common mistakes](cheat-sheets/common-mistakes.md).
 - Free article: [The API Design Checklist: 10 Decisions to Make Before You Write Code](https://www.designgurus.io/blog/api-design-checklist?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=framework)

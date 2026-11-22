@@ -87,5 +87,8 @@ The client sends each part with `PUT` to its URL. PUT is idempotent, so a failed
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-file-upload-api) has a lesson on large uploads and downloads and a complete file storage API design.
+- Lesson: [Large Uploads and Downloads](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/large-uploads-and-downloads?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-file-upload-api), in Grokking Modern API Design Interview
+- Lesson: [Interview Question: Design a File Storage API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/interview-question-design-a-file-storage-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-file-upload-api), in Grokking Modern API Design Interview
+- Lesson: [Designing Dropbox](https://www.designgurus.io/course-play/grokking-the-system-design-interview/doc/designing-dropbox?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-file-upload-api), in Grokking the System Design Interview
 - Related: [idempotency](../concepts/idempotency.md) and [HTTP methods](../cheat-sheets/http-methods.md).
 - Free article: [How to Design a Cloud Storage Service](https://www.designgurus.io/blog/design-cloud-storage-service?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-file-upload-api), the storage architecture that receives these uploads.

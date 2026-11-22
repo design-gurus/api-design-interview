@@ -82,6 +82,8 @@ Answer each follow-up question aloud in under 90 seconds. Start with the decisio
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-question-bank) answers these questions in full lessons and tests them in chapter assessments.
+- Lesson: [Short Review Questions](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/rapid-fire-questions?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-question-bank), in Grokking Modern API Design Interview
+- Lesson: [The 10 Minute API Answer](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/the-10-minute-api-answer?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-question-bank), in Grokking Modern API Design Interview
 - Questions about APIs between services are in the [microservices-interview-questions](https://github.com/design-gurus/microservices-interview-questions) repository.
 - Review the [common mistakes](common-mistakes.md) after each practice round.
 - Free article: [API Design Interview Questions: 10 Worked Answers and a Method](https://www.designgurus.io/blog/api-design-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=cheat-sheets-question-bank)

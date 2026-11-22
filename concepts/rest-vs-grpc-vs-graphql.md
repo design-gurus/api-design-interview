@@ -50,6 +50,9 @@ Many real products use two styles. The public surface is REST. The services behi
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rest-vs-grpc-vs-graphql) has separate lessons on gRPC contract design, GraphQL schema design, and real-time delivery.
+- Lesson: [REST vs gRPC vs GraphQL](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/rest-vs-grpc-vs-graphql?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rest-vs-grpc-vs-graphql), in Grokking Modern API Design Interview
+- Lesson: [gRPC Contract Design](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/grpc-contract-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rest-vs-grpc-vs-graphql), in Grokking Modern API Design Interview
+- Lesson: [GraphQL Schema Design](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/graphql-schema-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rest-vs-grpc-vs-graphql), in Grokking Modern API Design Interview
 - [Grokking Microservices for System Design Interviews](https://www.designgurus.io/course/grokking-microservices-for-system-design-interviews?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rest-vs-grpc-vs-graphql) covers communication between services.
 - Next concept: [pagination](pagination.md).
 - Free article: [REST vs GraphQL vs gRPC: Differences, Performance, and When to Use](https://www.designgurus.io/blog/rest-graphql-grpc-system-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-rest-vs-grpc-vs-graphql)

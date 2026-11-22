@@ -55,6 +55,8 @@ A tenant is one customer organization in a shared system. Derive the tenant from
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-authentication-and-authorization) has full lessons on authentication, authorization, and APIs with many tenants.
+- Lesson: [Authentication and Authorization for APIs](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/authentication-and-authorization-for-apis?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-authentication-and-authorization), in Grokking Modern API Design Interview
+- Lesson: [Designing for Many Tenants](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/designing-for-many-tenants?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-authentication-and-authorization), in Grokking Modern API Design Interview
 - Next concept: [rate limiting](rate-limiting.md).
 - Free answer: [What is OAuth 2.0 and how is it used for secure API authentication?](https://www.designgurus.io/answers/detail/what-is-oauth-20-and-how-is-it-used-for-secure-api-authentication-in-system-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-authentication-and-authorization)
 - Free answer: [How to understand OAuth and authentication for interviews](https://www.designgurus.io/answers/detail/how-to-understand-oauth-and-authentication-for-interviews?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-authentication-and-authorization)

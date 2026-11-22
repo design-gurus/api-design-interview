@@ -85,6 +85,9 @@ HTTP/1.1 201 Created
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-payments-api) has a payment API capstone with every operation, state, and failure specified.
+- Lesson: [Capstone: Design a Payment API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/capstone-design-a-payment-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-payments-api), in Grokking Modern API Design Interview
+- Lesson: [Interview Question: Design a Checkout API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/interview-question-design-a-checkout-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-payments-api), in Grokking Modern API Design Interview
+- Lesson: [Idempotency Keys](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/idempotency-keys?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-payments-api), in Grokking Modern API Design Interview
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-payments-api) covers the systems behind the contract.
 - Related: [error design](../concepts/error-design.md).
 - Free article: [Designing an Online Payment Processing System](https://www.designgurus.io/blog/design-online-payment-processing-system?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-payments-api), the system design behind this API.

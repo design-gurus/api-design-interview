@@ -53,6 +53,9 @@ A resource with a `status` field needs a stated set of allowed transitions. For 
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling) has a full chapter on resource modeling, URL design, and field types.
+- Lesson: [Resources, Not Actions](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/resources-not-actions?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling), in Grokking Modern API Design Interview
+- Lesson: [URL Design](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/url-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling), in Grokking Modern API Design Interview
+- Lesson: [From Feature to Data Model](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/from-feature-to-data-model?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling), in Grokking Modern API Design Interview
 - Next concept: [REST versus gRPC versus GraphQL](rest-vs-grpc-vs-graphql.md).
 - See the model applied in [Design a booking API](../questions/design-a-booking-api.md).
 - Free answer: [What is REST API design?](https://www.designgurus.io/answers/detail/what-is-rest-api-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-resource-modeling)

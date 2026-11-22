@@ -69,4 +69,6 @@ Some APIs use 422 for semantic validation. Others return 400 for every invalid i
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-error-design) covers status codes, error contracts, and reliability in full lessons.
+- Lesson: [Status Codes and Error Design](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/status-codes-and-error-design?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-error-design), in Grokking Modern API Design Interview
+- Lesson: [The Reliability Contract](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/the-reliability-contract?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-error-design), in Grokking Modern API Design Interview
 - Next concept: [authentication and authorization](authentication-and-authorization.md).

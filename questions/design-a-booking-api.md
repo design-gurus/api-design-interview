@@ -92,5 +92,7 @@ HTTP/1.1 201 Created
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-booking-api) works a booking API, a calendar API, and a checkout API in full.
+- Lesson: [Interview Question: Design a Booking API](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/interview-question-design-a-booking-api?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-booking-api), in Grokking Modern API Design Interview
+- Lesson: [Designing Ticketmaster](https://www.designgurus.io/course-play/grokking-the-system-design-interview/doc/designing-ticketmaster?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-booking-api), in Grokking the System Design Interview
 - Related: [idempotency](../concepts/idempotency.md) and [error design](../concepts/error-design.md).
 - Free article: [Designing an E-Ticketing and Booking System](https://www.designgurus.io/blog/design-ticketing-system?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=questions-design-a-booking-api), the system design behind this API.

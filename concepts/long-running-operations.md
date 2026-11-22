@@ -84,6 +84,8 @@ There are two forms. A generic `/operations` collection, shown above, works for 
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-long-running-operations) has full lessons on asynchronous APIs and on streaming responses from AI models.
+- Lesson: [Async APIs for Long Running Work](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/async-apis-for-long-running-work?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-long-running-operations), in Grokking Modern API Design Interview
+- Lesson: [Polling vs. Long-Polling vs. WebSockets vs. Webhooks](https://www.designgurus.io/course-play/grokking-the-system-design-interview/doc/polling-vs-longpolling-vs-webhooks?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-long-running-operations), in Grokking the System Design Interview
 - See the pattern in [Design a file upload API](../questions/design-a-file-upload-api.md).
 - Next concept: [caching and conditional requests](caching-and-conditional-requests.md).
 - Free answer: [What is polling vs long-polling vs webhooks?](https://www.designgurus.io/answers/detail/what-is-polling-vs-long-polling-vs-webhooks?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-long-running-operations), the ways a client learns that an operation has finished.

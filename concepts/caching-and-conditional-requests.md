@@ -81,4 +81,6 @@ Add `Vary: Authorization` or mark the response `private` whenever the body depen
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-caching-and-conditional-requests) has full lessons on caching, concurrency control, and read-your-writes consistency.
+- Lesson: [Caching in the Contract](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/caching-in-the-contract?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-caching-and-conditional-requests), in Grokking Modern API Design Interview
+- Lesson: [Concurrency and Conditional Requests](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/concurrency-and-conditional-requests?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-caching-and-conditional-requests), in Grokking Modern API Design Interview
 - Return to the [concepts index](README.md), or practice with [Design a booking API](../questions/design-a-booking-api.md).

@@ -75,6 +75,7 @@ The first item is the important one. Webhooks are a notification, and the events
 ## Go deeper
 
 - [Grokking Modern API Design Interview](https://www.designgurus.io/course/grokking-modern-api-design-interview?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-webhooks) has full lessons on webhooks, real-time delivery, and asynchronous APIs.
+- Lesson: [Webhooks: Designing the API That Calls Back](https://www.designgurus.io/course-play/grokking-modern-api-design-interview/doc/webhooks-designing-the-api-that-calls-back?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-webhooks), in Grokking Modern API Design Interview
 - See webhooks in use in [Design a notifications API](../questions/design-a-notifications-api.md).
 - Next concept: [long-running operations](long-running-operations.md).
 - Free article: [Grokking Webhooks](https://www.designgurus.io/blog/grokking-webhooks?utm_source=github&utm_medium=repo&utm_campaign=api-design-interview&utm_content=concepts-webhooks), a guide to pushing events to clients in place of polling.
